@@ -11,4 +11,8 @@ export default defineConfig({
     'process.env': {},
     global: 'window',
   },
+  server:{
+    port: 5174,
+    host: true
+  }
 })
